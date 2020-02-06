@@ -5,3 +5,5 @@ Welcome to the storprojekt20 wiki!
 23/1 - Idag har jag gjort en relativt onödig sketch över hur jag vill att hemsidan ska se ut. Denna blev jag nöjd med men då CSS är ännu en av mina svaga sidor har jag inget hopp för att det går att genomföra. Jag har dessutom gjort klart mitt ER-diagram som blev mycket bra. Jag har 3 entiter som är kopplade vi två många-till-många-kardinaliteter.
 
 30/1 - Idag har jag skapat min mappstruktur och börjat på mitt inloggningssystem. Då läraren inte var närvarande kunde jag inte riktigt få hjälp med mina problem så jag kom inte så långt.
+
+6/2 - Idag fortsatte jag programmera lite, men huvudsakligen skapade jag och gjorde färdigt min databas. ER-diagram över alla entiter och relationstabeller beskrivande databasens kardinaliteter finns bifogat här på Github.
