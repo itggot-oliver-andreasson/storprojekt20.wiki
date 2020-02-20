@@ -7,3 +7,5 @@ Welcome to the storprojekt20 wiki!
 30/1 - Idag har jag skapat min mappstruktur och börjat på mitt inloggningssystem. Då läraren inte var närvarande kunde jag inte riktigt få hjälp med mina problem så jag kom inte så långt.
 
 6/2 - Idag fortsatte jag programmera lite, men huvudsakligen skapade jag och gjorde färdigt min databas. ER-diagram över alla entiter och relationstabeller beskrivande databasens kardinaliteter finns bifogat här på Github.
+
+20/2 - jag sjunger djupare in i min ångest (halvt skoj, säg inte till kuratorn). Jag var frånvarande från en timme av lektionen men fick ändå gjort lite grann på min startsida. Dessutom han jag lägga in alla bilder jag kan tänkas använda i projektet.
